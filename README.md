@@ -12,7 +12,7 @@ When I'm not coding, I like playing VR, games in general, or trying to learn to 
 
 Knowledgeable C# and Python
 
-Current profile picture by [zilluzion](https://zilluzion.art/) and colored & shaded by [Shisei](https://vgen.co/Shisei)
+Current profile picture by [DanCrescentWolf](https://dancrescentwolf.art/)
 
 ###### Note: I am NOT short
 
